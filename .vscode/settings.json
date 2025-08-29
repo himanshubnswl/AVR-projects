@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        "io.h": "c",
+        "io90pwmx.h": "c",
+        "iom328p.h": "c",
+        "pindefines.h": "c",
+        "delay.h": "c",
+        "setbaud.h": "c",
+        "_serial_connection.h": "c"
+    }
+}
